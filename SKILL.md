@@ -1,9 +1,29 @@
 ---
 name: "odd-rules-shorts"
-description: "Use when planning, scripting or reviewing a Short for the Odd Rules YouTube channel: topic test, script beats, animation look, checks and upload text."
+description: "Use when planning, scripting or reviewing a Short for the Odd Rules YouTube channel: topic test, script beats, animation look, checks and upload text. Also use for short-form production and editing across Top 5 rankings, authorized viral clips, fxmambaluxury-inspired luxury and lifestyle montages, original stickman and Roblox-style block animation, podcast highlights, SFX, VFX, music, BPM sync, audio mixing, precise reference matching and social metadata. Route to the relevant playbook."
 ---
 
 # Odd Rules Shorts
+
+## Choose the format first
+
+Use this one skill across formats. Follow the requested deliverable and preferred tools. Start with the [shared checklist](references/workflow.md), then load just the relevant playbook. For hybrid briefs choose the primary format and borrow only the techniques needed. For an authorized exact-match request, inspect the source and use [reference-match mode](references/reference-match.md) before building.
+
+| Brief | Open |
+|---|---|
+| True Odd Rules story | Sections 1–7 below, [production](references/production.md) and [example](references/example.md) |
+| Top 5, countdown or rankings | [Minimal ranking edit](references/rankings.md) |
+| Viral-style or authorized clips | [Clip selection and context](references/clips.md) |
+| Luxury, lifestyle or fxmambaluxury-inspired edit | [Original montage](references/lifestyle.md) |
+| Stickman or Roblox-style block animation | [Animation playbooks](references/animation.md) |
+| Podcast, interview or talking-head excerpt | [Transcript-safe edits](references/podcast.md) |
+| Sound design, VFX or music | [SFX](references/sfx.md), [VFX](references/vfx.md) and [BPM and mix](references/mix.md) |
+
+For every format, earn attention in 0–4 seconds and pay off the promise. Include a spoken hook when there is speech. Keep silent formats visual. Use the [posting guide](references/posting.md) for delivery. The channel-specific runtime, narration, art direction, caption style and analytics rules below apply to factual Odd Rules episodes. Other formats follow their brief and the shared checks. Never invent missing footage, rights, measured tempo, a reviewer or a render. Never post or spend money.
+
+Check whether source inspection, timeline editing, audio measurement, rendering and playback are available. If a tool is absent, deliver the useful subset with shot timings, cue sheet, acceptance criteria and unrun checks. No specific host, editor or plugin is required to plan. [Installation and smoke prompts](references/install.md) are for setup only.
+
+## Original Odd Rules channel workflow
 
 ## 1. Pick the topic
 Write three candidate topics and compare them before choosing one. Keep a topic only if it passes all three tests:
