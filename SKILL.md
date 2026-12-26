@@ -1,6 +1,6 @@
 ---
 name: "odd-rules-shorts"
-description: "Use when planning, scripting or reviewing a Short for the Odd Rules YouTube channel: topic test, script beats, animation look, checks and upload text. Also use for short-form production and editing across Top 5 rankings, authorized viral clips, fxmambaluxury-inspired luxury and lifestyle montages, original stickman and Roblox-style block animation, podcast highlights, SFX, VFX, music, BPM sync, audio mixing, precise reference matching and social metadata. Route to the relevant playbook."
+description: "Use when planning, scripting or reviewing a Short for the Odd Rules YouTube channel: topic test, script beats, animation look, checks and upload text. Also use for short-form production and editing across Top 5 rankings, authorized viral clips, fxmambaluxury-inspired luxury and lifestyle montages, original stickman and Roblox-style block animation, podcast highlights, SFX, VFX, music, BPM sync, audio mixing, precise reference matching and social metadata. Use also for clipping campaigns, Content Rewards, fan identity and search metadata. Route to the relevant playbook."
 ---
 
 # Odd Rules Shorts
@@ -13,6 +13,7 @@ Use this one skill across formats. Follow the requested deliverable and preferre
 |---|---|
 | True Odd Rules story | Sections 1–7 below, [production](references/production.md) and [example](references/example.md) |
 | Top 5, countdown or rankings | [Minimal ranking edit](references/rankings.md) |
+| Clipping, fan pages or sponsor rewards | [Tutorial evidence](references/tutorial.md), [campaign checks](references/campaign.md), [copy and evaluation](references/clip-package.md) |
 | Viral-style or authorized clips | [Clip selection and context](references/clips.md) |
 | Luxury, lifestyle or fxmambaluxury-inspired edit | [Original montage](references/lifestyle.md) |
 | Stickman or Roblox-style block animation | [Animation playbooks](references/animation.md) |

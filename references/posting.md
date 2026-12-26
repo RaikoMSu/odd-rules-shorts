@@ -24,3 +24,5 @@ Recheck current official guidance and the actual account's controls before deliv
 - **Instagram and Facebook.** Meta describes [paid partnerships including gifts or other value](https://about.fb.com/fr/news/2023/02/comment-meta-accompagne-les-createurs-de-contenus-et-les-acteurs-de-linfluence-en-ligne/), [disclosure for realistic altered video or audio](https://about.fb.com/news/2024/02/labeling-ai-generated-images-on-facebook-instagram-and-threads/) and its [AI information labels](https://about.fb.com/news/2024/04/metas-approach-to-labeling-ai-generated-content-and-manipulated-media/). Confirm the current native tools. See [Instagram Reels publishing](https://about.fb.com/news/2020/08/introducing-instagram-reels/) and [Facebook guidance on irrelevant copy and excessive hashtags](https://about.fb.com/news/2025/04/cracking-down-spammy-content-facebook/).
 
 [Example drafts](example.md) · [Export checks](production.md)
+
+For fan clips, separate [metadata and pinned comments](clip-package.md) and check [campaign approval](campaign.md) before any release.

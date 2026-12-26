@@ -12,3 +12,5 @@
 **Pass when** a cold viewer can locate the obstacle and explain the recovery, the decisive action is intact, every inserted frame and sound is cleared, and the edit survives a phone crop. If no footage is available, return a selection worksheet and original shot plan.
 
 **Metadata angle.** Lead with the specific turn in the maze. Name the authorized workshop in the credit only with permission. Avoid invented view counts or staged “real incident” claims.
+
+For fan clips, separate [metadata and pinned comments](clip-package.md) and check [campaign approval](campaign.md) before any release.
