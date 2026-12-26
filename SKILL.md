@@ -40,3 +40,10 @@ Give the video, a cover with 4 to 6 big words, one title under 60 characters, a 
 
 ## 6. Learn from each upload
 Change one thing per Short: the topic type, the hook or the length. After 48 hours note views, the share of people who swiped away and the average watch percentage. Keep the change only if the numbers clearly beat the last five Shorts.
+
+
+## 7. Production and delivery checks
+
+Keep sections 1–6. For every script, pair meaningful action and a spoken promise in seconds 0–4 with a specific, truthful payoff. Use the [production checks](references/production.md) for the requested stage. If a reference comes with “exactly”, “1:1”, “one-on-one copy” or equivalent, enter [reference-match mode](references/reference-match.md) **before building**. Inspect the supplied material, verify scope and rights, measure the target and report actual differences.
+
+For delivery, keep the YouTube package above and prepare [four platform drafts](references/posting.md) with source, credits, required disclosures, and platform-specific bios when requested. Distinguish subtitles from post copy. See the [worked example](references/example.md). Keep drafts local until a person checks the result and explicitly authorizes any posting. A checklist never proves an untested render passed.
